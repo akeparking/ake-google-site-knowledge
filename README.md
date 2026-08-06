@@ -1,7 +1,7 @@
-# AKE Google Site Knowledge
+# AKE Parking Google Site Knowledge
 
-Public English knowledge distributed for the AKE Parking independent website and Google-facing use.
+Compiled English pages, structured data, and sitemap inputs for the Google-facing independent site.
 
-This repository receives generated public-channel files only. Private evidence, proposal metadata, internal source IDs, approval records, credentials, and internal paths are excluded.
+This repository is generated from approved public knowledge. Do not author or edit channel content here. Changes must come from a new validated release in the private source repository.
 
-The public knowledge package has not been generated yet.
+Release manifest: `1de87d45e76528848df91526f9f7a474c816726de24063477019587acb5bef03`.

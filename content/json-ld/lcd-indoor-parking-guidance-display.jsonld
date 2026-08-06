@@ -1,0 +1,7 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "LCD Indoor Parking Guidance Display",
+  "description": "AKE's LCD Indoor Parking Guidance Display presents parking availability and guidance information indoors; the DIS-NLCD series includes two-way and three-way variants.",
+  "url": "{{PUBLIC_BASE_URL}}/knowledge/lcd-indoor-parking-guidance-display/"
+}

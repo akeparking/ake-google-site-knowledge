@@ -1,0 +1,18 @@
+---
+title: Smart Barrier Gate
+slug: smart-barrier-gate
+summary: AKE Parking lists Smart Barrier Gate under the LPR & Barrier Systems product
+  family in its 2026 English catalog.
+page_type: product
+product_family: smart-barrier-gate
+audience:
+- B2B buyers
+- system integrators
+markets: []
+last_reviewed: '2026-08-06'
+publish_status: release_candidate
+---
+
+# Smart Barrier Gate
+
+AKE Parking lists **Smart Barrier Gate** under the **LPR & Barrier Systems** product family in its 2026 English product catalog.

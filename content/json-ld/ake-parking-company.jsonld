@@ -1,0 +1,7 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AKE Parking Company Profile",
+  "description": "AKE Parking is the overseas public brand of Guangdong AKE Parking Technology Co., Ltd., founded in 1997.",
+  "url": "{{PUBLIC_BASE_URL}}/knowledge/ake-parking-company/"
+}

@@ -1,0 +1,7 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "AKE Product Portfolio",
+  "description": "AKE Parking's product portfolio covers parking access, parking guidance, pedestrian access, EV charging, parking operations, and smart lighting.",
+  "url": "{{PUBLIC_BASE_URL}}/knowledge/ake-product-portfolio/"
+}

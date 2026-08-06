@@ -1,0 +1,7 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "LPR & Barrier Systems",
+  "description": "AKE LPR & Barrier Systems include approved barrier gate, LPR controller, payment, camera, and parking help-point product categories.",
+  "url": "{{PUBLIC_BASE_URL}}/knowledge/lpr-barrier-systems/"
+}
