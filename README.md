@@ -1,6 +1,6 @@
-# AKE Google GEO Knowledge
+# AKE Google Site Knowledge
 
-Public English knowledge distributed for the AKE Parking independent website and Google-facing GEO use.
+Public English knowledge distributed for the AKE Parking independent website and Google-facing use.
 
 This repository receives generated public-channel files only. Private evidence, proposal metadata, internal source IDs, approval records, credentials, and internal paths are excluded.
 
