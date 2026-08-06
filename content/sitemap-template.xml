@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/ake-parking-company/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/ake-product-portfolio/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/parking-guidance-systems/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/lpr-barrier-systems/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/high-speed-barrier-gate/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/smart-barrier-gate/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/prime-lpr-controller/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/all-in-one-lpr-barrier-system/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/pro-lpr-controller/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/essential-lpr-controller/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/lite-lpr-controller/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/automatic-pay-station/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/all-in-one-lpr-camera/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/video-parking-help-point-terminal/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/voice-parking-help-point-terminal/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/infrared-parking-guidance-sensor/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/ultrasonic-parking-guidance-sensor/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/parking-guidance-camera-pvd-30/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/parking-guidance-camera-pvd-21/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/parking-guidance-camera-pvd-20/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/2d-3d-car-finder-kiosk/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/2d-car-finder-kiosk/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/entrance-parking-guidance-display/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/led-indoor-parking-guidance-display/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/lcd-indoor-parking-guidance-display/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/parking-management-system/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/access-control-system/</loc></url>
+  <url><loc>{{PUBLIC_BASE_URL}}/knowledge/mobile-internet-parking/</loc></url>
+</urlset>

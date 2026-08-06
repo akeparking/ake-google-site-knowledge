@@ -1,0 +1,7 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "2D Car Finder Kiosk",
+  "description": "AKE Parking lists 2D Car Finder Kiosk under the Parking Guidance Systems product family in its 2026 English catalog.",
+  "url": "{{PUBLIC_BASE_URL}}/knowledge/2d-car-finder-kiosk/"
+}

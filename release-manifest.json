@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "channel": "google-geo",
+  "public_manifest_sha256": "1de87d45e76528848df91526f9f7a474c816726de24063477019587acb5bef03",
+  "license": "All Rights Reserved",
+  "files": [
+    {
+      "path": "json-ld/2d-3d-car-finder-kiosk.jsonld",
+      "sha256": "996944c218a737072d7adb9f9f37cd1c215559b89cb0a976f3e5d1bb06c3bace",
+      "bytes": 303
+    },
+    {
+      "path": "json-ld/2d-car-finder-kiosk.jsonld",
+      "sha256": "e80605ef27f048152bfd95141a0c597157f407dae747442b84a642b0a7660d5f",
+      "bytes": 294
+    },
+    {
+      "path": "json-ld/ake-parking-company.jsonld",
+      "sha256": "73ddb120b71c8d4e0f4adc788aaac991ffff3ae7745846470049b781ee42e63f",
+      "bytes": 295
+    },
+    {
+      "path": "json-ld/ake-product-portfolio.jsonld",
+      "sha256": "afa00b2c8b4161ba663ea838bfd1d8a417eb357992837d73fd638a28adc2f8e2",
+      "bytes": 326
+    },
+    {
+      "path": "json-ld/all-in-one-lpr-barrier-system.jsonld",
+      "sha256": "60660285715663a7fd924ec1e6d58ade222fd5cc27bf80c3d5b59a6cfe420ae3",
+      "bytes": 321
+    },
+    {
+      "path": "json-ld/all-in-one-lpr-camera.jsonld",
+      "sha256": "9f070c49ae24f0b8209c06e64a20cdb763eb550c993d0ffc88c35ec2f6bcbf98",
+      "bytes": 297
+    },
+    {
+      "path": "json-ld/automatic-pay-station.jsonld",
+      "sha256": "cc250a0e4e6f80c9fa7713ad457603838ed504abeed13c8df6d0c02580bfd74c",
+      "bytes": 297
+    },
+    {
+      "path": "json-ld/entrance-parking-guidance-display.jsonld",
+      "sha256": "ef36c5d06d4fc0458e14c522ab022eeeaf28666129777b617efd1b6f1a7ebe30",
+      "bytes": 336
+    },
+    {
+      "path": "json-ld/essential-lpr-controller.jsonld",
+      "sha256": "a507ef9988b7dada1ca67beb9bb3a2dab8cc579b88685ba2900dfa5a257254f6",
+      "bytes": 306
+    },
+    {
+      "path": "json-ld/high-speed-barrier-gate.jsonld",
+      "sha256": "d0f51524e67538fbf0030187407608557a1dd3f1080d3009e81a88c340604221",
+      "bytes": 303
+    },
+    {
+      "path": "json-ld/infrared-parking-guidance-sensor.jsonld",
+      "sha256": "011ec56fe62ea52fdf628dd36b145d2626479c58e2a1204285141e49b97318e6",
+      "bytes": 333
+    },
+    {
+      "path": "json-ld/lcd-indoor-parking-guidance-display.jsonld",
+      "sha256": "9ee6ce4060eb18eb674c2342ef5aaeb00185262e3cd3220ef5f09dd231f8168c",
+      "bytes": 376
+    },
+    {
+      "path": "json-ld/led-indoor-parking-guidance-display.jsonld",
+      "sha256": "711f6cbbc321e672ddf58bf7ac7bc6879b48bce1f884a2cd3963e757c2a87816",
+      "bytes": 342
+    },
+    {
+      "path": "json-ld/lite-lpr-controller.jsonld",
+      "sha256": "54364873483da479401386f66b85434d6f9243a4bcf619b79767552d8c2e4780",
+      "bytes": 291
+    },
+    {
+      "path": "json-ld/lpr-barrier-systems.jsonld",
+      "sha256": "f719119ebb00852dc41151d6ce1e6fa841ffbb1a4b7ad1975274eb998213dd3d",
+      "bytes": 312
+    },
+    {
+      "path": "json-ld/parking-guidance-camera-pvd-20.jsonld",
+      "sha256": "8b6ecd510c155a6024c35db196821384811c16bf56fec631f71ca360770e3e77",
+      "bytes": 327
+    },
+    {
+      "path": "json-ld/parking-guidance-camera-pvd-21.jsonld",
+      "sha256": "6cf4cdce60f0f70775b20bf330b6da4c5d70e826d37c06d675c7a336bd9074a6",
+      "bytes": 327
+    },
+    {
+      "path": "json-ld/parking-guidance-camera-pvd-30.jsonld",
+      "sha256": "8c33dfcf407461965c63c19d5d214d2a3f68be3e42a0fe527b2b4d239972045b",
+      "bytes": 327
+    },
+    {
+      "path": "json-ld/parking-guidance-systems.jsonld",
+      "sha256": "09c02cad320946f8a7e9ef35668738852e8dd43be8ba85f18daf0500300f536b",
+      "bytes": 307
+    },
+    {
+      "path": "json-ld/prime-lpr-controller.jsonld",
+      "sha256": "3625b11b60b7ec119962d0998e6c35e1bc003bbe36516fc0c093835ac37a0cd5",
+      "bytes": 294
+    },
+    {
+      "path": "json-ld/pro-lpr-controller.jsonld",
+      "sha256": "c53331d482f1adc05c7a07b22ee4de994ee7167d54a4cb90b209dd40e82cd44e",
+      "bytes": 288
+    },
+    {
+      "path": "json-ld/smart-barrier-gate.jsonld",
+      "sha256": "c4dc927541606bc01e3d606b9e7a5e2137738dfee13beee513418db01da7556b",
+      "bytes": 288
+    },
+    {
+      "path": "json-ld/ultrasonic-parking-guidance-sensor.jsonld",
+      "sha256": "8aa18b11b17f54eee4a821f62226ee126036765f6dd0c869e8c381253814e5f4",
+      "bytes": 339
+    },
+    {
+      "path": "json-ld/video-parking-help-point-terminal.jsonld",
+      "sha256": "1580bdbc007b5f79eba8ae727648dbaa4a4ddce7a0ccb0a2e554d911082ba0e8",
+      "bytes": 333
+    },
+    {
+      "path": "json-ld/voice-parking-help-point-terminal.jsonld",
+      "sha256": "d73789fbd5987c5caacccd62a1f4b897b6cdde64d98f9304cc4f00185eba26d9",
+      "bytes": 333
+    },
+    {
+      "path": "page-manifest.json",
+      "sha256": "af959b6775032e7b7263f17580eebb41ca2019b17094196a88bcbe791c88b68f",
+      "bytes": 5089
+    },
+    {
+      "path": "pages/2d-3d-car-finder-kiosk.md",
+      "sha256": "154ea9058f59a03a6723a03d5e8ebd9ca5a46d165a6b208543067921803a30bb",
+      "bytes": 537
+    },
+    {
+      "path": "pages/2d-car-finder-kiosk.md",
+      "sha256": "f5193c390df172004a54ccc0999636daa7816f52172cc051b97d302747e67141",
+      "bytes": 519
+    },
+    {
+      "path": "pages/access-control-system.md",
+      "sha256": "ec75c95b735b23fa57d7da5c7cb21b77643886094a050237ecea4e658f4ed54a",
+      "bytes": 487
+    },
+    {
+      "path": "pages/ake-parking-company.md",
+      "sha256": "6070801ffd4c0a53f270e3f6ba3c656dfc30b59d1e6cc739e0ae6046932166b4",
+      "bytes": 735
+    },
+    {
+      "path": "pages/ake-product-portfolio.md",
+      "sha256": "84f172065b9dbfd16a116bebe9bad86b40ad84e62fc28efa890ba4751f2a4c1e",
+      "bytes": 764
+    },
+    {
+      "path": "pages/all-in-one-lpr-barrier-system.md",
+      "sha256": "82d7fc925f6778fc213135042e875aac6de4f9302cb8c07bd0006515579530a7",
+      "bytes": 573
+    },
+    {
+      "path": "pages/all-in-one-lpr-camera.md",
+      "sha256": "c38529806088a655e306eb43057bc816f6e1d4a1414aa5b36a029f871f98638b",
+      "bytes": 525
+    },
+    {
+      "path": "pages/automatic-pay-station.md",
+      "sha256": "26e9cdd02968572b58cfd15abe0e5fe0c7a58058518ae5f6515ad24b6ef12e43",
+      "bytes": 525
+    },
+    {
+      "path": "pages/entrance-parking-guidance-display.md",
+      "sha256": "b503b852a0aa8082fcfa0aa78e84b4a4f49d9369f75f2eb8980734d5a857f316",
+      "bytes": 603
+    },
+    {
+      "path": "pages/essential-lpr-controller.md",
+      "sha256": "1b48a8f1fcaf9f1d69f8f7629b8e99878aa26a03180ca8dc66adac79bd6069b7",
+      "bytes": 543
+    },
+    {
+      "path": "pages/high-speed-barrier-gate.md",
+      "sha256": "1683dcffb4dd7073b14a0e0426a643193ddc87868f97b0dc063a8511b79326aa",
+      "bytes": 537
+    },
+    {
+      "path": "pages/infrared-parking-guidance-sensor.md",
+      "sha256": "67355fe9859e98b5e0ec2ae2cfc96a43c3d7074215bdb2899b85230f2b94f361",
+      "bytes": 597
+    },
+    {
+      "path": "pages/lcd-indoor-parking-guidance-display.md",
+      "sha256": "567f71bc7a210baf3d7e73bd16ee767981332c3e4ff3ff441f43bcc59d5b065b",
+      "bytes": 809
+    },
+    {
+      "path": "pages/led-indoor-parking-guidance-display.md",
+      "sha256": "47a7806d8f70b5afd92912831898a12379cf9f8885b9d2de94cfa0a5a54dd87b",
+      "bytes": 615
+    },
+    {
+      "path": "pages/lite-lpr-controller.md",
+      "sha256": "c37dea880cccbeea0dbe74b5683c7a053de423fcc28a044276ee5047dd67e358",
+      "bytes": 513
+    },
+    {
+      "path": "pages/lpr-barrier-systems.md",
+      "sha256": "12b2e8a224ca23a2ae94f96469259d948afa7ba5b9c5e257cbfcb1a0fb9acba3",
+      "bytes": 854
+    },
+    {
+      "path": "pages/mobile-internet-parking.md",
+      "sha256": "09d644e042790bddd4c73fab4f09d5b9417188b0f95ea83b49eb10eb3c3862a2",
+      "bytes": 497
+    },
+    {
+      "path": "pages/parking-guidance-camera-pvd-20.md",
+      "sha256": "162fe692bf4885f1bef2ccd4bdfb38c741eafb11e98ee9b4834d7f7c1930b24e",
+      "bytes": 585
+    },
+    {
+      "path": "pages/parking-guidance-camera-pvd-21.md",
+      "sha256": "931052f31a86af912ec6babcfef8031f1cdba91dabfb790a60fd52ab58b11311",
+      "bytes": 585
+    },
+    {
+      "path": "pages/parking-guidance-camera-pvd-30.md",
+      "sha256": "a836e990c1b7a6c78bd7d86a1e4fac8cc7c52fa9b8b58670c22eb2c973e1dcc7",
+      "bytes": 585
+    },
+    {
+      "path": "pages/parking-guidance-systems.md",
+      "sha256": "2529b3ba4c61ab541a4405ffc69d9d424c15eb0f8fee2409d7568e87f122e74f",
+      "bytes": 894
+    },
+    {
+      "path": "pages/parking-management-system.md",
+      "sha256": "b0c65a8306837f0be698d7ad81e5ffcafdaf3bc872a67c6094f73efd6a8b933c",
+      "bytes": 507
+    },
+    {
+      "path": "pages/prime-lpr-controller.md",
+      "sha256": "b3cd2e0c3e5969283f4a6631147fd572618ee31c910e7c6ba55011d2ffe8c6c1",
+      "bytes": 519
+    },
+    {
+      "path": "pages/pro-lpr-controller.md",
+      "sha256": "baabb9cb0294475175f7b3493b652ddaa8868ad44ef638203f96afaf894422d9",
+      "bytes": 507
+    },
+    {
+      "path": "pages/smart-barrier-gate.md",
+      "sha256": "7e0bc80b7904bdba34ed0645a4dd173b81e847b4f5b0ef098b0c3760abed75c0",
+      "bytes": 507
+    },
+    {
+      "path": "pages/ultrasonic-parking-guidance-sensor.md",
+      "sha256": "e6079f4f0e06fc4fb0670b58d863e816e97a1b0a3bdb96e5358539695e83346c",
+      "bytes": 609
+    },
+    {
+      "path": "pages/video-parking-help-point-terminal.md",
+      "sha256": "de3f2fd6024d7e1be6933feb0f819da4313732e5b70ce47364ed43a377b66fca",
+      "bytes": 597
+    },
+    {
+      "path": "pages/voice-parking-help-point-terminal.md",
+      "sha256": "e93249400ac63f940758d137e2017c10693524e4a58797328a40490c80dd9dc6",
+      "bytes": 597
+    },
+    {
+      "path": "sitemap-template.xml",
+      "sha256": "6b52b6a3ceceecd11ca4a8b1b0bdaaa94f2f4c9dc0c76a1427b24cf74068aa70",
+      "bytes": 2389
+    }
+  ]
+}
